@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Environment variables / API keys
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# macOS system file
+.DS_Store
